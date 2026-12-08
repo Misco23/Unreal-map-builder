@@ -1,0 +1,1795 @@
+{
+ "formato": "unreal-map-builder/plano",
+ "version": 1,
+ "asentamiento": {
+  "id": "E5",
+  "nombre": "Aldea agrícola del bosque",
+  "centro_rel_cm": [
+   3338511.1,
+   2532998.3
+  ],
+  "suelo_m": 125.7
+ },
+ "coordenadas": "Metros desde el centro del asentamiento. X hacia el este, Y hacia el sur. Giro en grados, igual que el yaw de Unreal.",
+ "guardado": "2026-12-08T14:40:19.954Z",
+ "catalogo": {
+  "id": "granja",
+  "elementos": [
+   {
+    "id": "casa_granja",
+    "nombre": "Casa de la granja",
+    "categoria": "edificio",
+    "medidas": [
+     14,
+     10,
+     9
+    ],
+    "color": "#c8875a",
+    "malla": null
+   },
+   {
+    "id": "posada",
+    "nombre": "Posada",
+    "categoria": "edificio",
+    "medidas": [
+     22,
+     14,
+     12
+    ],
+    "color": "#b5651d",
+    "malla": null
+   },
+   {
+    "id": "granero",
+    "nombre": "Granero",
+    "categoria": "edificio",
+    "medidas": [
+     24,
+     14,
+     13
+    ],
+    "color": "#a0412d",
+    "malla": null
+   },
+   {
+    "id": "molino",
+    "nombre": "Molino de viento",
+    "categoria": "edificio",
+    "medidas": [
+     9,
+     9,
+     18
+    ],
+    "color": "#d9c08c",
+    "malla": null
+   },
+   {
+    "id": "silo",
+    "nombre": "Silo",
+    "categoria": "edificio",
+    "medidas": [
+     6,
+     6,
+     14
+    ],
+    "color": "#9aa0a6",
+    "malla": null
+   },
+   {
+    "id": "cobertizo",
+    "nombre": "Cobertizo",
+    "categoria": "edificio",
+    "medidas": [
+     8,
+     6,
+     4
+    ],
+    "color": "#a67b5b",
+    "malla": null
+   },
+   {
+    "id": "casa_pequena",
+    "nombre": "Casa pequeña",
+    "categoria": "edificio",
+    "medidas": [
+     9,
+     7,
+     7
+    ],
+    "color": "#c49a6c",
+    "malla": null
+   },
+   {
+    "id": "gallinero",
+    "nombre": "Gallinero",
+    "categoria": "edificio",
+    "medidas": [
+     5,
+     4,
+     3
+    ],
+    "color": "#c9a26b",
+    "malla": null
+   },
+   {
+    "id": "pozo",
+    "nombre": "Pozo",
+    "categoria": "objeto",
+    "medidas": [
+     3,
+     3,
+     3
+    ],
+    "color": "#6d7b8d",
+    "malla": null
+   },
+   {
+    "id": "almiar",
+    "nombre": "Almiar de heno",
+    "categoria": "objeto",
+    "medidas": [
+     5,
+     5,
+     4
+    ],
+    "color": "#e0c050",
+    "malla": null
+   },
+   {
+    "id": "espantapajaros",
+    "nombre": "Espantapájaros",
+    "categoria": "objeto",
+    "medidas": [
+     1,
+     1,
+     2.5
+    ],
+    "color": "#d2b48c",
+    "malla": null
+   },
+   {
+    "id": "arbol_frutal",
+    "nombre": "Árbol frutal",
+    "categoria": "objeto",
+    "medidas": [
+     5,
+     5,
+     6
+    ],
+    "color": "#4f8a3c",
+    "malla": null
+   },
+   {
+    "id": "camino_tierra",
+    "nombre": "Camino de tierra",
+    "categoria": "linea",
+    "modo": "camino",
+    "ancho": 4,
+    "color": "#b89a6a",
+    "malla": null
+   },
+   {
+    "id": "camino_piedra",
+    "nombre": "Camino empedrado",
+    "categoria": "linea",
+    "modo": "camino",
+    "ancho": 3,
+    "color": "#9e9e9e",
+    "malla": null
+   },
+   {
+    "id": "cultivo_trigo",
+    "nombre": "Campo de trigo",
+    "categoria": "zona",
+    "color": "#e3c35a",
+    "relleno": {
+     "modo": "filas",
+     "ref": "planta_trigo",
+     "entre_filas": 1.5,
+     "paso": 1.5
+    }
+   },
+   {
+    "id": "cultivo_maiz",
+    "nombre": "Campo de maíz",
+    "categoria": "zona",
+    "color": "#c9b037",
+    "relleno": {
+     "modo": "filas",
+     "ref": "planta_maiz",
+     "entre_filas": 1.2,
+     "paso": 1
+    }
+   },
+   {
+    "id": "huerto",
+    "nombre": "Huerto",
+    "categoria": "zona",
+    "color": "#6fa84a",
+    "relleno": {
+     "modo": "filas",
+     "ref": "planta_huerto",
+     "entre_filas": 1,
+     "paso": 0.8
+    }
+   },
+   {
+    "id": "planta_trigo",
+    "nombre": "Mata de trigo",
+    "categoria": "pieza",
+    "medidas": [
+     1,
+     1,
+     1.1
+    ],
+    "color": "#e3c35a",
+    "malla": null
+   },
+   {
+    "id": "planta_maiz",
+    "nombre": "Mata de maíz",
+    "categoria": "pieza",
+    "medidas": [
+     0.8,
+     0.8,
+     2.2
+    ],
+    "color": "#c9b037",
+    "malla": null
+   },
+   {
+    "id": "planta_huerto",
+    "nombre": "Planta de huerto",
+    "categoria": "pieza",
+    "medidas": [
+     0.6,
+     0.6,
+     0.5
+    ],
+    "color": "#6fa84a",
+    "malla": null
+   }
+  ]
+ },
+ "elementos": [
+  {
+   "tipo": "edificio",
+   "ref": "casa_granja",
+   "x": 1620.74,
+   "y": -1857.92,
+   "giro": 223.9,
+   "escala": 1,
+   "id": "edi_2"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_tierra",
+   "puntos": [
+    [
+     1622.1,
+     -1873.22
+    ],
+    [
+     2402.48,
+     -1396.22
+    ],
+    [
+     1622.1,
+     -1873.22
+    ],
+    [
+     1169.91,
+     -1445.82
+    ]
+   ],
+   "ancho": 4,
+   "id": "lin_5"
+  },
+  {
+   "tipo": "zona",
+   "ref": "cultivo_trigo",
+   "puntos": [
+    [
+     1493.39,
+     -1725.26
+    ],
+    [
+     1188.11,
+     -1442.87
+    ],
+    [
+     1861.08,
+     -930.95
+    ],
+    [
+     2161.62,
+     -1289.03
+    ],
+    [
+     1499.92,
+     -1720.78
+    ]
+   ],
+   "giro": 0,
+   "densidad": 1,
+   "id": "zon_6"
+  },
+  {
+   "tipo": "zona",
+   "ref": "cultivo_maiz",
+   "puntos": [
+    [
+     1169.63,
+     -1416.89
+    ],
+    [
+     880.8,
+     -1137.66
+    ],
+    [
+     1555.46,
+     -576.59
+    ],
+    [
+     1825.61,
+     -902.13
+    ],
+    [
+     1171.06,
+     -1415.95
+    ]
+   ],
+   "giro": 0,
+   "densidad": 1,
+   "id": "zon_7"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "granero",
+   "x": 1510.72,
+   "y": -1746.43,
+   "giro": 222.8,
+   "escala": 1,
+   "id": "edi_8"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "posada",
+   "x": 1605.21,
+   "y": -1876.89,
+   "giro": 43.2,
+   "escala": 1,
+   "id": "edi_9"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "cobertizo",
+   "x": 1611.17,
+   "y": -1852.15,
+   "giro": 224,
+   "escala": 1,
+   "id": "edi_10"
+  },
+  {
+   "tipo": "zona",
+   "ref": "huerto",
+   "puntos": [
+    [
+     1615.57,
+     -1842.05
+    ],
+    [
+     1532.77,
+     -1759.27
+    ],
+    [
+     1752.69,
+     -1607.68
+    ],
+    [
+     1822.04,
+     -1709.88
+    ],
+    [
+     1615.83,
+     -1841.63
+    ]
+   ],
+   "giro": 0,
+   "densidad": 1,
+   "id": "zon_11"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "espantapajaros",
+   "x": 1608.29,
+   "y": -1838.4,
+   "giro": 43.3,
+   "escala": 1,
+   "id": "obj_12"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "espantapajaros",
+   "x": 1582.9,
+   "y": -1813.78,
+   "giro": 44.9,
+   "escala": 1,
+   "id": "obj_13"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "espantapajaros",
+   "x": 1553.54,
+   "y": -1783.65,
+   "giro": 40.8,
+   "escala": 1,
+   "id": "obj_14"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "silo",
+   "x": 1531.13,
+   "y": -1728.52,
+   "giro": 128.3,
+   "escala": 1,
+   "id": "edi_15"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "silo",
+   "x": 1540.18,
+   "y": -1721.08,
+   "giro": 127.6,
+   "escala": 1,
+   "id": "edi_16"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "silo",
+   "x": 1549.03,
+   "y": -1713.84,
+   "giro": 126.7,
+   "escala": 1,
+   "id": "edi_17"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "molino",
+   "x": 1567.98,
+   "y": -1699.32,
+   "giro": 129.5,
+   "escala": 1,
+   "id": "edi_18"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "molino",
+   "x": 1586.11,
+   "y": -1686.98,
+   "giro": 125.5,
+   "escala": 1,
+   "id": "edi_19"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "molino",
+   "x": 1606.04,
+   "y": -1672.83,
+   "giro": 124.5,
+   "escala": 1,
+   "id": "edi_20"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "molino",
+   "x": 1626.66,
+   "y": -1658.53,
+   "giro": 123.7,
+   "escala": 1,
+   "id": "edi_21"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1629.02,
+   "y": -1844.5,
+   "giro": 130.4,
+   "escala": 1,
+   "id": "obj_22"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "cobertizo",
+   "x": 1495.43,
+   "y": -1742.53,
+   "giro": 222.4,
+   "escala": 1,
+   "id": "edi_23"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1483.62,
+   "y": -1731.7,
+   "giro": 218.4,
+   "escala": 1,
+   "id": "obj_24"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1474.97,
+   "y": -1723.05,
+   "giro": 222.7,
+   "escala": 1,
+   "id": "obj_25"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1465.92,
+   "y": -1714,
+   "giro": 223.9,
+   "escala": 1,
+   "id": "obj_26"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1456.87,
+   "y": -1705.96,
+   "giro": 228,
+   "escala": 1,
+   "id": "obj_27"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1448.22,
+   "y": -1697.92,
+   "giro": 227.7,
+   "escala": 1,
+   "id": "obj_28"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1439.24,
+   "y": -1689.38,
+   "giro": 223.3,
+   "escala": 1,
+   "id": "obj_29"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1430.6,
+   "y": -1680.93,
+   "giro": 225,
+   "escala": 1,
+   "id": "obj_30"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1421.55,
+   "y": -1672.69,
+   "giro": 225.9,
+   "escala": 1,
+   "id": "obj_31"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "almiar",
+   "x": 1413.1,
+   "y": -1664.24,
+   "giro": 225,
+   "escala": 1,
+   "id": "obj_32"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1504.37,
+   "y": -1734.93,
+   "giro": 131.2,
+   "escala": 1,
+   "id": "obj_33"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "gallinero",
+   "x": 1636.95,
+   "y": -1855.59,
+   "giro": 218.1,
+   "escala": 1,
+   "id": "edi_34"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_tierra",
+   "puntos": [
+    [
+     1170.28,
+     -1446.49
+    ],
+    [
+     8.31,
+     -346.4
+    ]
+   ],
+   "ancho": 4,
+   "id": "lin_35"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1586.96,
+   "y": -1850.23,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_36"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1579.31,
+   "y": -1843,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_37"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1571.54,
+   "y": -1835.44,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_38"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1560.67,
+   "y": -1825.29,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_39"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_piedra",
+   "puntos": [
+    [
+     1569.31,
+     -1827.28
+    ],
+    [
+     1558.79,
+     -1838.04
+    ],
+    [
+     1582,
+     -1859
+    ],
+    [
+     1355.05,
+     -1644.66
+    ],
+    [
+     1558.88,
+     -1838.13
+    ]
+   ],
+   "ancho": 3,
+   "id": "lin_40"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1552.77,
+   "y": -1817.89,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_41"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1544.76,
+   "y": -1810.45,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_42"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1536.46,
+   "y": -1802.33,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_43"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1573.37,
+   "y": -1860.51,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_44"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1566.11,
+   "y": -1853.78,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_45"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1558.89,
+   "y": -1847.27,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_46"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1550.17,
+   "y": -1839.17,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_47"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1542.55,
+   "y": -1831.77,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_48"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_piedra",
+   "puntos": [
+    [
+     1539.75,
+     -1822.09
+    ],
+    [
+     1512.8,
+     -1851.97
+    ]
+   ],
+   "ancho": 3,
+   "id": "lin_49"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1534.23,
+   "y": -1838.64,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_50"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1527.34,
+   "y": -1846.04,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_51"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1517.02,
+   "y": -1837.3,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_52"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1530.47,
+   "y": -1820.78,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_53"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1522.14,
+   "y": -1813.19,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_54"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1524.07,
+   "y": -1829.66,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_55"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_granja",
+   "x": 1507.2,
+   "y": -1859,
+   "giro": 50.6,
+   "escala": 1,
+   "id": "edi_56"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1513.69,
+   "y": -1805.05,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_58"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1504.95,
+   "y": -1796.74,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_59"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1527.98,
+   "y": -1793.99,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_60"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1519.04,
+   "y": -1786.06,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_61"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_piedra",
+   "puntos": [
+    [
+     1504.77,
+     -1785.72
+    ],
+    [
+     1514.84,
+     -1775.96
+    ]
+   ],
+   "ancho": 3,
+   "id": "lin_62"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1520.17,
+   "y": -1853.74,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_63"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1510.06,
+   "y": -1844.89,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_65"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1496.47,
+   "y": -1788.52,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_66"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1487.69,
+   "y": -1780.15,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_67"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_piedra",
+   "puntos": [
+    [
+     1484.03,
+     -1768.75
+    ],
+    [
+     1438.58,
+     -1817.8
+    ]
+   ],
+   "ancho": 3,
+   "id": "lin_68"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1476.71,
+   "y": -1786.59,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_69"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1469.36,
+   "y": -1794.36,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_70"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1454.61,
+   "y": -1810.16,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_71"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1446.47,
+   "y": -1818.98,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_72"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1466.91,
+   "y": -1777.24,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_73"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1459.48,
+   "y": -1785.51,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_74"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1452.12,
+   "y": -1793.49,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_75"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1444.51,
+   "y": -1801.66,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_76"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1436.53,
+   "y": -1810.4,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_77"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_piedra",
+   "puntos": [
+    [
+     1458.71,
+     -1798.69
+    ],
+    [
+     1487.94,
+     -1824.95
+    ]
+   ],
+   "ancho": 3,
+   "id": "lin_78"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1465.09,
+   "y": -1813.3,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_79"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1472.82,
+   "y": -1820.27,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_80"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1480.46,
+   "y": -1827.09,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_81"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1474.36,
+   "y": -1803.8,
+   "giro": 226.9,
+   "escala": 1,
+   "id": "edi_82"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1481.7,
+   "y": -1810.71,
+   "giro": 226.9,
+   "escala": 1,
+   "id": "edi_83"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1489.51,
+   "y": -1817.55,
+   "giro": 226.9,
+   "escala": 1,
+   "id": "edi_84"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_granja",
+   "x": 1494.34,
+   "y": -1830.96,
+   "giro": 137.6,
+   "escala": 1,
+   "id": "edi_85"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_granja",
+   "x": 1432.75,
+   "y": -1824.93,
+   "giro": 50.6,
+   "escala": 1,
+   "id": "edi_86"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1472.42,
+   "y": -1766.16,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_87"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1464.32,
+   "y": -1758.18,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_88"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1455.77,
+   "y": -1750.02,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_89"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1504.17,
+   "y": -1771.69,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_90"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1494.68,
+   "y": -1763.04,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_91"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1485.66,
+   "y": -1754.41,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_92"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1476.81,
+   "y": -1745.95,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_93"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1467.66,
+   "y": -1737.17,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_94"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1458.58,
+   "y": -1728.54,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_95"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1448.83,
+   "y": -1719.52,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_96"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1439.2,
+   "y": -1710.25,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_97"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1429.2,
+   "y": -1700.86,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_98"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "gallinero",
+   "x": 1485.9,
+   "y": -1836.82,
+   "giro": 48.1,
+   "escala": 1,
+   "id": "edi_99"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "gallinero",
+   "x": 1424.36,
+   "y": -1834.97,
+   "giro": 48.1,
+   "escala": 1,
+   "id": "edi_100"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1490.67,
+   "y": -1839.6,
+   "giro": 48.4,
+   "escala": 1,
+   "id": "obj_101"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1500.21,
+   "y": -1810.58,
+   "giro": 136.3,
+   "escala": 1,
+   "id": "obj_102"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1542.9,
+   "y": -1852.12,
+   "giro": 136.3,
+   "escala": 1,
+   "id": "obj_103"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1442.33,
+   "y": -1829.12,
+   "giro": 136.3,
+   "escala": 1,
+   "id": "obj_104"
+  },
+  {
+   "tipo": "linea",
+   "ref": "camino_piedra",
+   "puntos": [
+    [
+     1452.71,
+     -1739.45
+    ],
+    [
+     1411.4,
+     -1784.21
+    ],
+    [
+     1345.69,
+     -1728.01
+    ],
+    [
+     1387.7,
+     -1677.89
+    ]
+   ],
+   "ancho": 3,
+   "id": "lin_105"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1441.68,
+   "y": -1736.3,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_106"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1431.97,
+   "y": -1727.04,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_107"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1421.67,
+   "y": -1717,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_108"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1411.79,
+   "y": -1707.85,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_109"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1401.51,
+   "y": -1697.95,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_110"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1391.24,
+   "y": -1688.63,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_111"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1435.05,
+   "y": -1748.57,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_112"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1426.27,
+   "y": -1758.09,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_113"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1417.99,
+   "y": -1766.96,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_114"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1445.49,
+   "y": -1757.59,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_115"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1436.66,
+   "y": -1766.59,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_116"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1428.38,
+   "y": -1776.13,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_117"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1419.8,
+   "y": -1785.08,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_118"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1402.19,
+   "y": -1785.08,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_119"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1393.16,
+   "y": -1777.33,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_120"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1383.9,
+   "y": -1769.79,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_121"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1374.88,
+   "y": -1762.26,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_122"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1365.58,
+   "y": -1754.27,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_123"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1355.51,
+   "y": -1745.96,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_124"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1345.61,
+   "y": -1736.97,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_125"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1344.85,
+   "y": -1718.73,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_126"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1353.39,
+   "y": -1708.2,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_127"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1362.07,
+   "y": -1698.1,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_128"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1370.47,
+   "y": -1688,
+   "giro": 318.2,
+   "escala": 1,
+   "id": "edi_129"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1378.96,
+   "y": -1676.83,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_130"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1380.79,
+   "y": -1696.63,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_131"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1355.19,
+   "y": -1727.05,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_132"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1364.02,
+   "y": -1716.81,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_133"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1372.42,
+   "y": -1706.85,
+   "giro": 137.5,
+   "escala": 1,
+   "id": "edi_134"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1364.77,
+   "y": -1735.39,
+   "giro": 229.5,
+   "escala": 1,
+   "id": "edi_135"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1374.87,
+   "y": -1743.85,
+   "giro": 229.5,
+   "escala": 1,
+   "id": "edi_136"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1383.84,
+   "y": -1751.6,
+   "giro": 229.5,
+   "escala": 1,
+   "id": "edi_137"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1392.67,
+   "y": -1759.49,
+   "giro": 229.5,
+   "escala": 1,
+   "id": "edi_138"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1401.92,
+   "y": -1767.1,
+   "giro": 229.5,
+   "escala": 1,
+   "id": "edi_139"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1411.17,
+   "y": -1774.71,
+   "giro": 229.5,
+   "escala": 1,
+   "id": "edi_140"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "pozo",
+   "x": 1403.47,
+   "y": -1732.87,
+   "giro": 46.9,
+   "escala": 1,
+   "id": "obj_141"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "gallinero",
+   "x": 1399.5,
+   "y": -1729.28,
+   "giro": 48.9,
+   "escala": 1,
+   "id": "edi_142"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1375.25,
+   "y": -1727.39,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_143"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1392.11,
+   "y": -1742.84,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_144"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1409.7,
+   "y": -1758,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_145"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1384.87,
+   "y": -1716.62,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_146"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1393.44,
+   "y": -1706.37,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_147"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1411.56,
+   "y": -1721.21,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_148"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1428.21,
+   "y": -1735.73,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_149"
+  },
+  {
+   "tipo": "objeto",
+   "ref": "arbol_frutal",
+   "x": 1419.78,
+   "y": -1746.9,
+   "giro": 49.6,
+   "escala": 1,
+   "id": "obj_150"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1420.5,
+   "y": -1692.44,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_151"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1411.63,
+   "y": -1684.33,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_152"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1401.96,
+   "y": -1675.34,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_153"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1391.88,
+   "y": -1665.98,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_154"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1381.42,
+   "y": -1655.79,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_155"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1371.93,
+   "y": -1646.81,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_156"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1363.81,
+   "y": -1638.88,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_157"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1370.17,
+   "y": -1668.3,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_158"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1361.21,
+   "y": -1659.52,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_159"
+  },
+  {
+   "tipo": "edificio",
+   "ref": "casa_pequena",
+   "x": 1352.78,
+   "y": -1651.58,
+   "giro": 46,
+   "escala": 1,
+   "id": "edi_160"
+  }
+ ]
+}
