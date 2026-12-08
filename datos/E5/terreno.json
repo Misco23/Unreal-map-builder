@@ -1,0 +1,65 @@
+{
+ "id": "E5",
+ "nombre": "Aldea agrícola del bosque",
+ "region": "Este",
+ "nota": "",
+ "tamano_m": [
+  4200,
+  3500
+ ],
+ "radio_m": 1649.8,
+ "suelo_m": 125.7,
+ "centro_rel_cm": [
+  3338511.1,
+  2532998.3
+ ],
+ "ventana": {
+  "x0": -3400.0,
+  "y0": -3400.0,
+  "ancho": 6800.0,
+  "alto": 6800.0
+ },
+ "alturas": {
+  "archivo": "alturas.bin",
+  "columnas": 866,
+  "filas": 866,
+  "paso_m": 7.87402,
+  "origen": [
+   -3400.843,
+   -3400.837
+  ],
+  "escala": 0.1
+ },
+ "imagenes": {
+  "mapa": {
+   "archivo": "mapa.jpg",
+   "m_por_px": 4.0,
+   "origen": [
+    -3400.0,
+    -3400.0
+   ]
+  },
+  "biomas": {
+   "archivo": "biomas.jpg",
+   "m_por_px": 4.0,
+   "origen": [
+    -3400.0,
+    -3400.0
+   ]
+  },
+  "arboles": {
+   "archivo": "arboles.png",
+   "m_por_px": 4.0,
+   "origen": [
+    -3400.0,
+    -3400.0
+   ]
+  }
+ },
+ "landscape": {
+  "esquina_cm_si_centrado": [
+   -2500000.0,
+   -1900000.0
+  ]
+ }
+}

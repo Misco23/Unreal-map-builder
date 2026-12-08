@@ -4,7 +4,8 @@ import { Plano } from './plano.js';
 import { Vista } from './vista.js';
 import { area, centro, dentro, distPolilinea, longitud, r1, r2 } from './geometria.js';
 
-const CATALOGO_POR_ASENTAMIENTO = { O6: 'granja' };
+const CATALOGO_POR_ASENTAMIENTO = { O6: 'granja', E5: 'granja' };
+const POR_DEFECTO = 'E5';   // el que se abre si la dirección no dice otro
 const $ = (s) => document.querySelector(s);
 const el = (tag, attrs = {}, ...hijos) => {
   const n = document.createElement(tag);
@@ -38,7 +39,8 @@ async function iniciar() {
   const lista = await (await fetch('datos/asentamientos.json')).json();
   const params = new URLSearchParams(location.search);
   const preparados = lista.filter((a) => a.preparado);
-  const id = params.get('a') && preparados.some((a) => a.id === params.get('a')) ? params.get('a') : preparados[0].id;
+  const pedido = params.get('a') || POR_DEFECTO;
+  const id = preparados.some((a) => a.id === pedido) ? pedido : preparados[0].id;
   const sel = $('#asentamiento');
   for (const a of lista) {
     sel.append(el('option', { value: a.id, disabled: !a.preparado, selected: a.id === id },
