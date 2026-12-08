@@ -1,0 +1,282 @@
+[
+ {
+  "id": "N1",
+  "nombre": "Fortaleza de los caballeros",
+  "region": "Norte",
+  "tamano_m": [
+   900,
+   700
+  ],
+  "preparado": false
+ },
+ {
+  "id": "N2",
+  "nombre": "Aldea élfica de las runas",
+  "region": "Norte",
+  "tamano_m": [
+   1300,
+   1100
+  ],
+  "preparado": false
+ },
+ {
+  "id": "N3",
+  "nombre": "Campamento nómada del hielo",
+  "region": "Norte",
+  "tamano_m": [
+   700,
+   600
+  ],
+  "preparado": false
+ },
+ {
+  "id": "N4",
+  "nombre": "Forja del volcán",
+  "region": "Norte",
+  "tamano_m": [
+   2000,
+   1600
+  ],
+  "preparado": false
+ },
+ {
+  "id": "N5",
+  "nombre": "Refugio de viajeros y perros",
+  "region": "Norte",
+  "tamano_m": [
+   600,
+   400
+  ],
+  "preparado": false
+ },
+ {
+  "id": "N6",
+  "nombre": "Coto de caza (franja de tormentas)",
+  "region": "Norte",
+  "tamano_m": [
+   5000,
+   4500
+  ],
+  "preparado": false
+ },
+ {
+  "id": "O1",
+  "nombre": "Ciudad de las brujas",
+  "region": "Oeste",
+  "tamano_m": [
+   1600,
+   1100
+  ],
+  "preparado": false
+ },
+ {
+  "id": "O2",
+  "nombre": "Ciudad colgante de los árboles",
+  "region": "Oeste",
+  "tamano_m": [
+   3500,
+   3500
+  ],
+  "preparado": false
+ },
+ {
+  "id": "O3",
+  "nombre": "Aldea de los cazadores de dragones",
+  "region": "Oeste",
+  "tamano_m": [
+   1500,
+   900
+  ],
+  "preparado": false
+ },
+ {
+  "id": "O4",
+  "nombre": "Aldea del pantano",
+  "region": "Oeste",
+  "tamano_m": [
+   3200,
+   2200
+  ],
+  "preparado": false
+ },
+ {
+  "id": "O5",
+  "nombre": "Templo de la selva",
+  "region": "Oeste",
+  "tamano_m": [
+   350,
+   350
+  ],
+  "preparado": false
+ },
+ {
+  "id": "O6",
+  "nombre": "Granja y posada del lago",
+  "region": "Oeste",
+  "tamano_m": [
+   2500,
+   1600
+  ],
+  "preparado": true
+ },
+ {
+  "id": "S1",
+  "nombre": "Fuerte de la sabana",
+  "region": "Sur",
+  "tamano_m": [
+   1100,
+   900
+  ],
+  "preparado": false
+ },
+ {
+  "id": "S2",
+  "nombre": "Poblado del cañón",
+  "region": "Sur",
+  "tamano_m": [
+   1400,
+   600
+  ],
+  "preparado": false
+ },
+ {
+  "id": "S3",
+  "nombre": "Ciudad del oasis",
+  "region": "Sur",
+  "tamano_m": [
+   3000,
+   2400
+  ],
+  "preparado": false
+ },
+ {
+  "id": "S4",
+  "nombre": "Gran pirámide",
+  "region": "Sur",
+  "tamano_m": [
+   500,
+   500
+  ],
+  "preparado": false
+ },
+ {
+  "id": "S5",
+  "nombre": "Barrio portuario del sur",
+  "region": "Sur",
+  "tamano_m": [
+   2800,
+   1800
+  ],
+  "preparado": false
+ },
+ {
+  "id": "S6",
+  "nombre": "Embarcadero del desierto",
+  "region": "Sur",
+  "tamano_m": [
+   600,
+   900
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E1",
+  "nombre": "Ciudad de la pagoda",
+  "region": "Este",
+  "tamano_m": [
+   2600,
+   1400
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E2",
+  "nombre": "Aldea de la garganta de la cascada",
+  "region": "Este",
+  "tamano_m": [
+   800,
+   500
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E3",
+  "nombre": "Ciudad gemela norte",
+  "region": "Este",
+  "tamano_m": [
+   3000,
+   2300
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E4",
+  "nombre": "Ciudad gemela sur",
+  "region": "Este",
+  "tamano_m": [
+   3000,
+   2200
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E5",
+  "nombre": "Aldea agrícola del bosque",
+  "region": "Este",
+  "tamano_m": [
+   4200,
+   3500
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E6",
+  "nombre": "Campamento del bosque",
+  "region": "Este",
+  "tamano_m": [
+   1200,
+   700
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E7",
+  "nombre": "Faro de la bahía",
+  "region": "Este",
+  "tamano_m": [
+   60,
+   60
+  ],
+  "preparado": false
+ },
+ {
+  "id": "E8",
+  "nombre": "Casa de la pradera",
+  "region": "Este",
+  "tamano_m": [
+   120,
+   80
+  ],
+  "preparado": false
+ },
+ {
+  "id": "P1",
+  "nombre": "Cueva helada",
+  "region": "Norte",
+  "tamano_m": [
+   200,
+   200
+  ],
+  "preparado": false
+ },
+ {
+  "id": "P2",
+  "nombre": "Islas Cardinales (barrera)",
+  "region": "Centro",
+  "tamano_m": [
+   5800,
+   5800
+  ],
+  "preparado": false
+ }
+]

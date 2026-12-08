@@ -1,0 +1,65 @@
+{
+ "id": "O6",
+ "nombre": "Granja y posada del lago",
+ "region": "Oeste",
+ "nota": "Granja y molino junto al lago. Posible candidato al hueco sin decidir del oeste.",
+ "tamano_m": [
+  2500,
+  1600
+ ],
+ "radio_m": 1164.6,
+ "suelo_m": 37.9,
+ "centro_rel_cm": [
+  1814830.2,
+  2377718.7
+ ],
+ "ventana": {
+  "x0": -2000.0,
+  "y0": -2000.0,
+  "ancho": 4000.0,
+  "alto": 4000.0
+ },
+ "alturas": {
+  "archivo": "alturas.bin",
+  "columnas": 510,
+  "filas": 510,
+  "paso_m": 7.87402,
+  "origen": [
+   -2006.561,
+   -2005.522
+  ],
+  "escala": 0.1
+ },
+ "imagenes": {
+  "mapa": {
+   "archivo": "mapa.jpg",
+   "m_por_px": 4.0,
+   "origen": [
+    -2000.0,
+    -2000.0
+   ]
+  },
+  "biomas": {
+   "archivo": "biomas.jpg",
+   "m_por_px": 4.0,
+   "origen": [
+    -2000.0,
+    -2000.0
+   ]
+  },
+  "arboles": {
+   "archivo": "arboles.png",
+   "m_por_px": 4.0,
+   "origen": [
+    -2000.0,
+    -2000.0
+   ]
+  }
+ },
+ "landscape": {
+  "esquina_cm_si_centrado": [
+   -2500000.0,
+   -1900000.0
+  ]
+ }
+}

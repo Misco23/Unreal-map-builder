@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unreal Map Builder</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header>
+  <div class="marca">Unreal Map Builder</div>
+  <select id="asentamiento" title="Asentamiento"></select>
+  <div class="grupo">
+    <button id="b-nuevo" title="Empezar un plano vacío">Nuevo</button>
+    <button id="b-abrir" title="Abrir un plano guardado (.json)">Abrir…</button>
+    <button id="b-guardar" class="principal" title="Descargar el plano para pasarlo a Unreal (Ctrl+S)">Guardar plano</button>
+    <button id="b-imagen" title="Descargar una imagen de lo que se ve">Imagen</button>
+  </div>
+  <div class="grupo">
+    <button id="b-deshacer" title="Deshacer (Ctrl+Z)">↶</button>
+    <button id="b-rehacer" title="Rehacer (Ctrl+Y)">↷</button>
+    <button id="b-encuadrar" title="Ver todo el asentamiento">⤢</button>
+  </div>
+  <button id="b-ayuda" title="Cómo se usa">?</button>
+  <input type="file" id="archivo" accept=".json,application/json" hidden>
+</header>
+
+<main>
+  <aside id="izquierda">
+    <div id="paleta"></div>
+  </aside>
+
+  <section id="centro">
+    <canvas id="lienzo"></canvas>
+    <div id="aviso"></div>
+    <footer>
+      <span id="estado">Mueve el ratón sobre el mapa</span>
+      <span id="pista"></span>
+    </footer>
+  </section>
+
+  <aside id="derecha">
+    <div class="cabecera">
+      <h2 id="titulo">Cargando…</h2>
+      <p id="nota"></p>
+    </div>
+    <details open><summary>Propiedades</summary><div id="propiedades"></div></details>
+    <details open><summary>Elementos <span id="cuenta"></span></summary><div id="lista"></div></details>
+    <details><summary>Capas del mapa</summary><div id="capas"></div></details>
+  </aside>
+</main>
+
+<dialog id="ayuda">
+  <h2>Cómo se usa</h2>
+  <ol>
+    <li><b>Mira el terreno.</b> El fondo es el mapa pintado del juego con el relieve real. La línea discontinua blanca es el tamaño previsto del asentamiento.
+      Rueda del ratón: zoom. Arrastrar con el botón derecho (o con la barra espaciadora pulsada): mover la vista.</li>
+    <li><b>Coloca edificios y objetos.</b> Elige uno en la paleta de la izquierda y haz clic en el mapa. <kbd>Q</kbd>/<kbd>E</kbd> lo giran antes de colocarlo.
+      La flecha indica hacia dónde mira.</li>
+    <li><b>Dibuja caminos, vallas y muros.</b> Elige el tipo y haz clic punto a punto. Doble clic o <kbd>Intro</kbd> para terminar.</li>
+    <li><b>Dibuja zonas</b> (campos, huertos, pastos, arboledas). Unreal las rellena solas con plantas, árboles o animales.
+      En los campos puedes cambiar la dirección de las filas.</li>
+    <li><b>Aplanar terreno</b> (⛰): marca dónde quieres el suelo llano y a qué altura.</li>
+    <li><b>Edita:</b> clic para seleccionar, arrastra para mover; el círculo naranja gira. <kbd>Supr</kbd> borra, <kbd>Ctrl+D</kbd> duplica, <kbd>Ctrl+Z</kbd> deshace.</li>
+    <li><b>Guardar plano</b> descarga un archivo <code>plano_XX.json</code>. Pásaselo a Claude para construirlo en Unreal.
+      El navegador también guarda el trabajo solo, pero conviene descargar el archivo.</li>
+  </ol>
+  <p>Las medidas están en metros. X hacia el este, Y hacia el sur, el centro del asentamiento es (0, 0).</p>
+  <button id="ayuda-cerrar" class="principal">Entendido</button>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
