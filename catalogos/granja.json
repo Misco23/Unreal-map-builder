@@ -3,46 +3,424 @@
  "nombre": "Granja y campo",
  "nota": "Catálogo provisional. Las medidas son aproximadas (metros: ancho en X, fondo en Y, alto). Cuando se exporten los modelos reales de los packs de Fab desde Unreal, cada entrada tendrá su 'malla' y sus medidas reales. Sin malla, Unreal pone una caja del mismo tamaño.",
  "elementos": [
-  {"id": "casa_granja", "nombre": "Casa de la granja", "categoria": "edificio", "medidas": [14, 10, 9], "color": "#c8875a", "malla": null},
-  {"id": "posada", "nombre": "Posada", "categoria": "edificio", "medidas": [22, 14, 12], "color": "#b5651d", "malla": null},
-  {"id": "granero", "nombre": "Granero", "categoria": "edificio", "medidas": [24, 14, 13], "color": "#a0412d", "malla": null},
-  {"id": "molino", "nombre": "Molino de viento", "categoria": "edificio", "medidas": [9, 9, 18], "color": "#d9c08c", "malla": null},
-  {"id": "silo", "nombre": "Silo", "categoria": "edificio", "medidas": [6, 6, 14], "color": "#9aa0a6", "malla": null},
-  {"id": "establo", "nombre": "Establo", "categoria": "edificio", "medidas": [20, 10, 7], "color": "#8b5a2b", "malla": null},
-  {"id": "cobertizo", "nombre": "Cobertizo", "categoria": "edificio", "medidas": [8, 6, 4], "color": "#a67b5b", "malla": null},
-  {"id": "casa_pequena", "nombre": "Casa pequeña", "categoria": "edificio", "medidas": [9, 7, 7], "color": "#c49a6c", "malla": null},
-  {"id": "gallinero", "nombre": "Gallinero", "categoria": "edificio", "medidas": [5, 4, 3], "color": "#c9a26b", "malla": null},
-
-  {"id": "pozo", "nombre": "Pozo", "categoria": "objeto", "medidas": [3, 3, 3], "color": "#6d7b8d", "malla": null},
-  {"id": "carro", "nombre": "Carro", "categoria": "objeto", "medidas": [5, 2.5, 3], "color": "#7a5230", "malla": null},
-  {"id": "almiar", "nombre": "Almiar de heno", "categoria": "objeto", "medidas": [5, 5, 4], "color": "#e0c050", "malla": null},
-  {"id": "abrevadero", "nombre": "Abrevadero", "categoria": "objeto", "medidas": [4, 1.5, 1], "color": "#5d8aa8", "malla": null},
-  {"id": "lena", "nombre": "Pila de leña", "categoria": "objeto", "medidas": [3, 1.5, 1.5], "color": "#8b6b4a", "malla": null},
-  {"id": "barriles", "nombre": "Barriles y cajas", "categoria": "objeto", "medidas": [2, 2, 1.2], "color": "#6b4f2f", "malla": null},
-  {"id": "espantapajaros", "nombre": "Espantapájaros", "categoria": "objeto", "medidas": [1, 1, 2.5], "color": "#d2b48c", "malla": null},
-  {"id": "vaca", "nombre": "Vaca", "categoria": "objeto", "medidas": [2.4, 0.9, 1.5], "color": "#f2f2f2", "malla": null},
-  {"id": "arbol_frutal", "nombre": "Árbol frutal", "categoria": "objeto", "medidas": [5, 5, 6], "color": "#4f8a3c", "malla": null},
-  {"id": "arbol", "nombre": "Árbol", "categoria": "objeto", "medidas": [7, 7, 12], "color": "#2f6b2f", "malla": null},
-
-  {"id": "camino_tierra", "nombre": "Camino de tierra", "categoria": "linea", "modo": "camino", "ancho": 4, "color": "#b89a6a", "malla": null},
-  {"id": "camino_piedra", "nombre": "Camino empedrado", "categoria": "linea", "modo": "camino", "ancho": 3, "color": "#9e9e9e", "malla": null},
-  {"id": "valla_madera", "nombre": "Valla de madera", "categoria": "linea", "modo": "valla", "pieza": "valla_tramo", "color": "#7b5b3a"},
-  {"id": "muro_piedra", "nombre": "Muro de piedra", "categoria": "linea", "modo": "valla", "pieza": "muro_tramo", "color": "#8a8a8a"},
-  {"id": "seto", "nombre": "Seto", "categoria": "linea", "modo": "valla", "pieza": "seto_tramo", "color": "#3f7a35"},
-
-  {"id": "cultivo_trigo", "nombre": "Campo de trigo", "categoria": "zona", "color": "#e3c35a", "relleno": {"modo": "filas", "ref": "planta_trigo", "entre_filas": 1.5, "paso": 1.5}},
-  {"id": "cultivo_maiz", "nombre": "Campo de maíz", "categoria": "zona", "color": "#c9b037", "relleno": {"modo": "filas", "ref": "planta_maiz", "entre_filas": 1.2, "paso": 1.0}},
-  {"id": "huerto", "nombre": "Huerto", "categoria": "zona", "color": "#6fa84a", "relleno": {"modo": "filas", "ref": "planta_huerto", "entre_filas": 1.0, "paso": 0.8}},
-  {"id": "frutales", "nombre": "Huerto de frutales", "categoria": "zona", "color": "#4f8a3c", "relleno": {"modo": "filas", "ref": "arbol_frutal", "entre_filas": 8, "paso": 7}},
-  {"id": "pasto", "nombre": "Pasto con vacas", "categoria": "zona", "color": "#8fbf5a", "relleno": {"modo": "disperso", "ref": "vaca", "por_hectarea": 8}},
-  {"id": "arboleda", "nombre": "Arboleda", "categoria": "zona", "color": "#2f6b2f", "relleno": {"modo": "disperso", "ref": "arbol", "por_hectarea": 60}},
-  {"id": "patio", "nombre": "Patio de tierra", "categoria": "zona", "color": "#c2a67a", "relleno": null},
-
-  {"id": "valla_tramo", "nombre": "Tramo de valla", "categoria": "pieza", "medidas": [2, 0.15, 1.2], "color": "#7b5b3a", "malla": null},
-  {"id": "muro_tramo", "nombre": "Tramo de muro", "categoria": "pieza", "medidas": [2, 0.6, 1.4], "color": "#8a8a8a", "malla": null},
-  {"id": "seto_tramo", "nombre": "Tramo de seto", "categoria": "pieza", "medidas": [2, 1, 1.6], "color": "#3f7a35", "malla": null},
-  {"id": "planta_trigo", "nombre": "Mata de trigo", "categoria": "pieza", "medidas": [1, 1, 1.1], "color": "#e3c35a", "malla": null},
-  {"id": "planta_maiz", "nombre": "Mata de maíz", "categoria": "pieza", "medidas": [0.8, 0.8, 2.2], "color": "#c9b037", "malla": null},
-  {"id": "planta_huerto", "nombre": "Planta de huerto", "categoria": "pieza", "medidas": [0.6, 0.6, 0.5], "color": "#6fa84a", "malla": null}
+  {
+   "id": "casa_granja",
+   "nombre": "Casa de la granja",
+   "categoria": "edificio",
+   "medidas": [
+    14,
+    10,
+    9
+   ],
+   "color": "#c8875a",
+   "malla": null
+  },
+  {
+   "id": "posada",
+   "nombre": "Posada",
+   "categoria": "edificio",
+   "medidas": [
+    22,
+    14,
+    12
+   ],
+   "color": "#b5651d",
+   "malla": null
+  },
+  {
+   "id": "granero",
+   "nombre": "Granero",
+   "categoria": "edificio",
+   "medidas": [
+    24,
+    14,
+    13
+   ],
+   "color": "#a0412d",
+   "malla": null
+  },
+  {
+   "id": "molino",
+   "nombre": "Molino de viento",
+   "categoria": "edificio",
+   "medidas": [
+    9,
+    9,
+    18
+   ],
+   "color": "#d9c08c",
+   "malla": null
+  },
+  {
+   "id": "silo",
+   "nombre": "Silo",
+   "categoria": "edificio",
+   "medidas": [
+    6,
+    6,
+    14
+   ],
+   "color": "#9aa0a6",
+   "malla": null
+  },
+  {
+   "id": "establo",
+   "nombre": "Establo",
+   "categoria": "edificio",
+   "medidas": [
+    20,
+    10,
+    7
+   ],
+   "color": "#8b5a2b",
+   "malla": null
+  },
+  {
+   "id": "cobertizo",
+   "nombre": "Cobertizo",
+   "categoria": "edificio",
+   "medidas": [
+    8,
+    6,
+    4
+   ],
+   "color": "#a67b5b",
+   "malla": null
+  },
+  {
+   "id": "casa_pequena",
+   "nombre": "Casa pequeña",
+   "categoria": "edificio",
+   "medidas": [
+    9,
+    7,
+    7
+   ],
+   "color": "#c49a6c",
+   "malla": null
+  },
+  {
+   "id": "gallinero",
+   "nombre": "Gallinero",
+   "categoria": "edificio",
+   "medidas": [
+    5,
+    4,
+    3
+   ],
+   "color": "#c9a26b",
+   "malla": null
+  },
+  {
+   "id": "pozo",
+   "nombre": "Pozo",
+   "categoria": "objeto",
+   "medidas": [
+    3,
+    3,
+    3
+   ],
+   "color": "#6d7b8d",
+   "malla": null
+  },
+  {
+   "id": "carro",
+   "nombre": "Carro",
+   "categoria": "objeto",
+   "medidas": [
+    5,
+    2.5,
+    3
+   ],
+   "color": "#7a5230",
+   "malla": null
+  },
+  {
+   "id": "almiar",
+   "nombre": "Almiar de heno",
+   "categoria": "objeto",
+   "medidas": [
+    5,
+    5,
+    4
+   ],
+   "color": "#e0c050",
+   "malla": null
+  },
+  {
+   "id": "abrevadero",
+   "nombre": "Abrevadero",
+   "categoria": "objeto",
+   "medidas": [
+    4,
+    1.5,
+    1
+   ],
+   "color": "#5d8aa8",
+   "malla": null
+  },
+  {
+   "id": "lena",
+   "nombre": "Pila de leña",
+   "categoria": "objeto",
+   "medidas": [
+    3,
+    1.5,
+    1.5
+   ],
+   "color": "#8b6b4a",
+   "malla": null
+  },
+  {
+   "id": "barriles",
+   "nombre": "Barriles y cajas",
+   "categoria": "objeto",
+   "medidas": [
+    2,
+    2,
+    1.2
+   ],
+   "color": "#6b4f2f",
+   "malla": null
+  },
+  {
+   "id": "espantapajaros",
+   "nombre": "Espantapájaros",
+   "categoria": "objeto",
+   "medidas": [
+    1,
+    1,
+    2.5
+   ],
+   "color": "#d2b48c",
+   "malla": null
+  },
+  {
+   "id": "vaca",
+   "nombre": "Vaca",
+   "categoria": "objeto",
+   "medidas": [
+    2.4,
+    0.9,
+    1.5
+   ],
+   "color": "#f2f2f2",
+   "malla": null
+  },
+  {
+   "id": "arbol_frutal",
+   "nombre": "Árbol frutal",
+   "categoria": "objeto",
+   "medidas": [
+    5,
+    5,
+    6
+   ],
+   "color": "#4f8a3c",
+   "malla": null
+  },
+  {
+   "id": "arbol",
+   "nombre": "Árbol",
+   "categoria": "objeto",
+   "medidas": [
+    7,
+    7,
+    12
+   ],
+   "color": "#2f6b2f",
+   "malla": null
+  },
+  {
+   "id": "camino_tierra",
+   "nombre": "Camino de tierra",
+   "categoria": "linea",
+   "modo": "camino",
+   "ancho": 4,
+   "color": "#b89a6a",
+   "malla": null
+  },
+  {
+   "id": "camino_piedra",
+   "nombre": "Camino empedrado",
+   "categoria": "linea",
+   "modo": "camino",
+   "ancho": 3,
+   "color": "#9e9e9e",
+   "malla": null
+  },
+  {
+   "id": "valla_madera",
+   "nombre": "Valla de madera",
+   "categoria": "linea",
+   "modo": "valla",
+   "pieza": "valla_tramo",
+   "color": "#7b5b3a"
+  },
+  {
+   "id": "muro_piedra",
+   "nombre": "Muro de piedra",
+   "categoria": "linea",
+   "modo": "valla",
+   "pieza": "muro_tramo",
+   "color": "#8a8a8a"
+  },
+  {
+   "id": "seto",
+   "nombre": "Seto",
+   "categoria": "linea",
+   "modo": "valla",
+   "pieza": "seto_tramo",
+   "color": "#3f7a35"
+  },
+  {
+   "id": "cultivo_trigo",
+   "nombre": "Campo de trigo",
+   "categoria": "zona",
+   "color": "#e3c35a",
+   "relleno": {
+    "modo": "filas",
+    "ref": "planta_trigo",
+    "entre_filas": 3,
+    "paso": 3
+   }
+  },
+  {
+   "id": "cultivo_maiz",
+   "nombre": "Campo de maíz",
+   "categoria": "zona",
+   "color": "#c9b037",
+   "relleno": {
+    "modo": "filas",
+    "ref": "planta_maiz",
+    "entre_filas": 3,
+    "paso": 2.5
+   }
+  },
+  {
+   "id": "huerto",
+   "nombre": "Huerto",
+   "categoria": "zona",
+   "color": "#6fa84a",
+   "relleno": {
+    "modo": "filas",
+    "ref": "planta_huerto",
+    "entre_filas": 1.5,
+    "paso": 1.2
+   }
+  },
+  {
+   "id": "frutales",
+   "nombre": "Huerto de frutales",
+   "categoria": "zona",
+   "color": "#4f8a3c",
+   "relleno": {
+    "modo": "filas",
+    "ref": "arbol_frutal",
+    "entre_filas": 8,
+    "paso": 7
+   }
+  },
+  {
+   "id": "pasto",
+   "nombre": "Pasto con vacas",
+   "categoria": "zona",
+   "color": "#8fbf5a",
+   "relleno": {
+    "modo": "disperso",
+    "ref": "vaca",
+    "por_hectarea": 8
+   }
+  },
+  {
+   "id": "arboleda",
+   "nombre": "Arboleda",
+   "categoria": "zona",
+   "color": "#2f6b2f",
+   "relleno": {
+    "modo": "disperso",
+    "ref": "arbol",
+    "por_hectarea": 60
+   }
+  },
+  {
+   "id": "patio",
+   "nombre": "Patio de tierra",
+   "categoria": "zona",
+   "color": "#c2a67a",
+   "relleno": null
+  },
+  {
+   "id": "valla_tramo",
+   "nombre": "Tramo de valla",
+   "categoria": "pieza",
+   "medidas": [
+    2,
+    0.15,
+    1.2
+   ],
+   "color": "#7b5b3a",
+   "malla": null
+  },
+  {
+   "id": "muro_tramo",
+   "nombre": "Tramo de muro",
+   "categoria": "pieza",
+   "medidas": [
+    2,
+    0.6,
+    1.4
+   ],
+   "color": "#8a8a8a",
+   "malla": null
+  },
+  {
+   "id": "seto_tramo",
+   "nombre": "Tramo de seto",
+   "categoria": "pieza",
+   "medidas": [
+    2,
+    1,
+    1.6
+   ],
+   "color": "#3f7a35",
+   "malla": null
+  },
+  {
+   "id": "planta_trigo",
+   "nombre": "Parche de trigo",
+   "categoria": "pieza",
+   "medidas": [
+    2.6,
+    2.6,
+    1.1
+   ],
+   "color": "#e3c35a",
+   "malla": null
+  },
+  {
+   "id": "planta_maiz",
+   "nombre": "Parche de maíz",
+   "categoria": "pieza",
+   "medidas": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "color": "#c9b037",
+   "malla": null
+  },
+  {
+   "id": "planta_huerto",
+   "nombre": "Planta de huerto",
+   "categoria": "pieza",
+   "medidas": [
+    0.9,
+    0.9,
+    0.5
+   ],
+   "color": "#6fa84a",
+   "malla": null
+  }
  ]
 }

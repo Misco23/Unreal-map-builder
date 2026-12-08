@@ -185,8 +185,8 @@
     "relleno": {
      "modo": "filas",
      "ref": "planta_trigo",
-     "entre_filas": 1.5,
-     "paso": 1.5
+     "entre_filas": 3,
+     "paso": 3
     }
    },
    {
@@ -197,8 +197,8 @@
     "relleno": {
      "modo": "filas",
      "ref": "planta_maiz",
-     "entre_filas": 1.2,
-     "paso": 1
+     "entre_filas": 3,
+     "paso": 2.5
     }
    },
    {
@@ -209,17 +209,17 @@
     "relleno": {
      "modo": "filas",
      "ref": "planta_huerto",
-     "entre_filas": 1,
-     "paso": 0.8
+     "entre_filas": 1.5,
+     "paso": 1.2
     }
    },
    {
     "id": "planta_trigo",
-    "nombre": "Mata de trigo",
+    "nombre": "Parche de trigo",
     "categoria": "pieza",
     "medidas": [
-     1,
-     1,
+     2.6,
+     2.6,
      1.1
     ],
     "color": "#e3c35a",
@@ -227,11 +227,11 @@
    },
    {
     "id": "planta_maiz",
-    "nombre": "Mata de maíz",
+    "nombre": "Parche de maíz",
     "categoria": "pieza",
     "medidas": [
-     0.8,
-     0.8,
+     2.2,
+     2.2,
      2.2
     ],
     "color": "#c9b037",
@@ -242,8 +242,8 @@
     "nombre": "Planta de huerto",
     "categoria": "pieza",
     "medidas": [
-     0.6,
-     0.6,
+     0.9,
+     0.9,
      0.5
     ],
     "color": "#6fa84a",
