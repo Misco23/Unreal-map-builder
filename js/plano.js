@@ -1,5 +1,5 @@
 // El plano de un asentamiento: lista de elementos, deshacer/rehacer, guardado automático y exportación.
-import { esquinas, r1, r2 } from './geometria.js?v=2';
+import { esquinas, r1, r2 } from './geometria.js?v=3';
 
 export const FORMATO = 'unreal-map-builder/plano';
 export const VERSION = 1;
@@ -15,6 +15,7 @@ export class Plano {
     this.futuro = [];
     this.alCambiar = () => {};
     this.clave = 'umb-plano-' + terreno.info.id;
+    this.base = null;
   }
 
   // --- Elementos ---------------------------------------------------------------------------------------------
@@ -84,8 +85,34 @@ export class Plano {
   }
 
   cambiado() {
-    try { localStorage.setItem(this.clave, JSON.stringify(this.exportar())); } catch (_) { /* sin espacio: no pasa nada */ }
+    this.guardarLocal();
     this.alCambiar();
+  }
+
+  // Copia en este navegador. 'base' = fecha de la versión de GitHub de la que salió (para saber si GitHub tiene otra más nueva).
+  guardarLocal() {
+    try {
+      localStorage.setItem(this.clave, JSON.stringify({ ...this.exportar(), base_github: this.base || null }));
+    } catch (_) { /* sin espacio: no pasa nada */ }
+  }
+
+  leerLocal() {
+    try {
+      const d = JSON.parse(localStorage.getItem(this.clave) || 'null');
+      return d && d.formato === FORMATO ? d : null;
+    } catch (_) { return null; }
+  }
+
+  // Carga los elementos de un plano sin pasar por deshacer (al abrir el editor)
+  cargar(datos, base) {
+    this.elementos = datos.elementos || [];
+    let n = 0;
+    for (const e of this.elementos) { const m = /_(\d+)$/.exec(e.id); if (m) n = Math.max(n, +m[1]); }
+    this.siguiente = n + 1;
+    this.base = base;
+    this.pasado = [];
+    this.futuro = [];
+    this.guardarLocal();
   }
 
   // --- Guardar y abrir ----------------------------------------------------------------------------------------
@@ -130,18 +157,5 @@ export class Plano {
     for (const e of this.elementos) { const m = /_(\d+)$/.exec(e.id); if (m) n = Math.max(n, +m[1]); }
     this.siguiente = n + 1;
     this.cambiado();
-  }
-
-  recuperar() {
-    const t = localStorage.getItem(this.clave);
-    if (!t) return false;
-    try {
-      const d = JSON.parse(t);
-      this.elementos = d.elementos || [];
-      let n = 0;
-      for (const e of this.elementos) { const m = /_(\d+)$/.exec(e.id); if (m) n = Math.max(n, +m[1]); }
-      this.siguiente = n + 1;
-      return this.elementos.length > 0;
-    } catch (_) { return false; }
   }
 }

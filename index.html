@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unreal Map Builder</title>
-<link rel="stylesheet" href="css/estilo.css?v=2">
+<link rel="stylesheet" href="css/estilo.css?v=3">
 </head>
 <body>
 <header>
-  <div class="marca">Unreal Map Builder <small>v2</small></div>
+  <div class="marca">Unreal Map Builder <small>v3</small></div>
   <select id="asentamiento" title="Asentamiento"></select>
   <div class="grupo">
     <button id="b-nuevo" title="Empezar un plano vacío">Nuevo</button>
     <button id="b-abrir" title="Abrir un plano guardado (.json)">Abrir…</button>
     <button id="b-guardar" class="principal" title="Descargar el plano para pasarlo a Unreal (Ctrl+S)">Guardar plano</button>
     <button id="b-imagen" title="Descargar una imagen de lo que se ve">Imagen</button>
+    <button id="b-github" title="Abrir la versión del plano guardada en GitHub (carpeta planos/)">Versión de GitHub</button>
   </div>
   <div class="grupo">
     <button id="b-deshacer" title="Deshacer (Ctrl+Z)">↶</button>
@@ -62,13 +63,15 @@
       En los campos puedes cambiar la dirección de las filas.</li>
     <li><b>Aplanar terreno</b> (⛰): marca dónde quieres el suelo llano y a qué altura.</li>
     <li><b>Edita:</b> clic para seleccionar, arrastra para mover; el círculo naranja gira. <kbd>Supr</kbd> borra, <kbd>Ctrl+D</kbd> duplica, <kbd>Ctrl+Z</kbd> deshace.</li>
-    <li><b>Guardar plano</b> descarga un archivo <code>plano_XX.json</code>. Pásaselo a Claude para construirlo en Unreal.
-      El navegador también guarda el trabajo solo, pero conviene descargar el archivo.</li>
+    <li><b>Guardar plano</b> descarga un archivo <code>plano_XX.json</code>. Pásaselo a Claude: lo guarda en GitHub (carpeta <code>planos/</code>) y lo construye en Unreal.</li>
+    <li><b>Seguir otro día:</b> el editor guarda solo cada cambio en este navegador y, al abrirlo, carga la última versión de GitHub.
+      Así puedes seguir desde cualquier ordenador. Si tu copia del navegador y la de GitHub no coinciden, te pregunta cuál abrir.
+      <b>Versión de GitHub</b> vuelve a la guardada allí.</li>
   </ol>
   <p>Las medidas están en metros. X hacia el este, Y hacia el sur, el centro del asentamiento es (0, 0).</p>
   <button id="ayuda-cerrar" class="principal">Entendido</button>
 </dialog>
 
-<script type="module" src="js/main.js?v=2"></script>
+<script type="module" src="js/main.js?v=3"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 // Editor de asentamientos: arranque, herramientas, paneles y atajos de teclado.
-import { Terreno } from './terreno.js?v=2';
-import { Plano } from './plano.js?v=2';
-import { Vista } from './vista.js?v=2';
-import { area, centro, dentro, distPolilinea, longitud, r1, r2 } from './geometria.js?v=2';
+import { Terreno } from './terreno.js?v=3';
+import { Plano } from './plano.js?v=3';
+import { Vista } from './vista.js?v=3';
+import { area, centro, dentro, distPolilinea, longitud, r1, r2 } from './geometria.js?v=3';
 
 const CATALOGO_POR_ASENTAMIENTO = { O6: 'granja', E5: 'granja' };
 const POR_DEFECTO = 'E5';   // el que se abre si la dirección no dice otro
@@ -51,7 +51,7 @@ async function iniciar() {
   terreno = await Terreno.cargar(`datos/${id}/`);
   const catalogo = await (await fetch(`catalogos/${CATALOGO_POR_ASENTAMIENTO[id] || 'granja'}.json`, { cache: 'no-cache' })).json();
   plano = new Plano(terreno, catalogo);
-  const recuperado = plano.recuperar();
+  const mensaje = await abrirPlanoInicial(id);
   vista = new Vista($('#lienzo'), terreno, plano);
   vista.encuadrar(terreno.info.tamano_m[0] * 1.15, terreno.info.tamano_m[1] * 1.15);
   plano.alCambiar = () => { panelPropiedades(); panelLista(); pedirDibujo(); };
@@ -68,8 +68,53 @@ async function iniciar() {
   panelLista();
   window.addEventListener('resize', () => { vista.ajustar(); pedirDibujo(); });
   pedirDibujo();
-  if (recuperado) aviso(`Recuperado el plano guardado en este navegador (${plano.elementos.length} elementos).`);
+  if (mensaje) aviso(mensaje);
 }
+
+// Versión del plano guardada en GitHub (carpeta planos/), o null si aún no hay
+async function planoDeGithub(id) {
+  try {
+    const r = await fetch(`planos/plano_${id}.json`, { cache: 'no-cache' });
+    if (!r.ok) return null;
+    const d = await r.json();
+    return d && d.asentamiento && d.asentamiento.id === id ? d : null;
+  } catch (_) { return null; }
+}
+
+const fecha = (iso) => (iso ? new Date(iso).toLocaleString('es-ES', { dateStyle: 'medium', timeStyle: 'short' }) : '—');
+
+// Al abrir: la copia de este navegador si sale de la última versión de GitHub; si GitHub tiene una más nueva, se pregunta.
+async function abrirPlanoInicial(id) {
+  const local = plano.leerLocal();
+  const github = await planoDeGithub(id);
+  estadoGithub = github;
+  if (github && (!local || !local.elementos.length)) {
+    plano.cargar(github, github.guardado);
+    return `Abierto el plano guardado en GitHub (${fecha(github.guardado)}, ${github.elementos.length} elementos).`;
+  }
+  if (github && local.base_github !== github.guardado && JSON.stringify(local.elementos) === JSON.stringify(github.elementos)) {
+    // Es el mismo plano (por ejemplo, el que se descargó de aquí y se subió a GitHub): nada que preguntar
+    plano.cargar(github, github.guardado);
+    return `Abierto el plano guardado en GitHub (${fecha(github.guardado)}).`;
+  }
+  if (github && local.base_github !== github.guardado) {
+    const usarGithub = confirm(
+      `En GitHub hay una versión del plano guardada el ${fecha(github.guardado)} (${github.elementos.length} elementos), ` +
+      `distinta de la copia de este navegador (${local.elementos.length} elementos, último cambio el ${fecha(local.guardado)}).\n\n` +
+      'Aceptar: abrir la versión de GitHub.\nCancelar: seguir con la copia de este navegador.');
+    if (usarGithub) {
+      plano.cargar(github, github.guardado);
+      return 'Abierta la versión de GitHub.';
+    }
+  }
+  if (local && local.elementos.length) {
+    plano.cargar(local, local.base_github || null);
+    return `Recuperado el plano de este navegador (${local.elementos.length} elementos).`;
+  }
+  return null;
+}
+
+let estadoGithub = null;
 
 let pendiente = false;
 function pedirDibujo() {
@@ -213,6 +258,18 @@ function conectarBotones() {
     plano.elementos = [];
     plano.cambiado();
     limpiarSeleccion();
+  };
+  $('#b-github').onclick = async () => {
+    const g = await planoDeGithub(terreno.info.id);
+    if (!g) { aviso('Todavía no hay ningún plano de este asentamiento guardado en GitHub.', true); return; }
+    if (!confirm(`¿Abrir la versión de GitHub (${fecha(g.guardado)}, ${g.elementos.length} elementos)? Se puede deshacer con Ctrl+Z.`)) return;
+    plano.guardarPaso();
+    const pasado = plano.pasado;
+    plano.cargar(g, g.guardado);
+    plano.pasado = pasado;
+    plano.alCambiar();
+    limpiarSeleccion();
+    aviso('Abierta la versión de GitHub.');
   };
   $('#b-ayuda').onclick = () => $('#ayuda').showModal();
   $('#ayuda-cerrar').onclick = () => $('#ayuda').close();
