@@ -107,3 +107,4 @@ dialog::backdrop { background: rgba(0,0,0,0.6); }
 dialog h2 { margin-top: 0; }
 dialog li { margin-bottom: 8px; }
 kbd { background: var(--panel2); border: 1px solid var(--borde); border-radius: 4px; padding: 0 5px; font-size: 12px; }
+.marca small { color: var(--suave); font-weight: 400; }

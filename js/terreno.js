@@ -12,8 +12,8 @@ function cargarImagen(url) {
 
 export class Terreno {
   static async cargar(base) {
-    const info = await (await fetch(base + 'terreno.json')).json();
-    const buf = await (await fetch(base + info.alturas.archivo)).arrayBuffer();
+    const info = await (await fetch(base + 'terreno.json', { cache: 'no-cache' })).json();
+    const buf = await (await fetch(base + info.alturas.archivo, { cache: 'no-cache' })).arrayBuffer();
     const crudo = new Int16Array(buf);
     const alt = new Float32Array(crudo.length);
     for (let i = 0; i < crudo.length; i++) alt[i] = crudo[i] * info.alturas.escala;

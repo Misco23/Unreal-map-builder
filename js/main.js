@@ -1,8 +1,8 @@
 // Editor de asentamientos: arranque, herramientas, paneles y atajos de teclado.
-import { Terreno } from './terreno.js';
-import { Plano } from './plano.js';
-import { Vista } from './vista.js';
-import { area, centro, dentro, distPolilinea, longitud, r1, r2 } from './geometria.js';
+import { Terreno } from './terreno.js?v=2';
+import { Plano } from './plano.js?v=2';
+import { Vista } from './vista.js?v=2';
+import { area, centro, dentro, distPolilinea, longitud, r1, r2 } from './geometria.js?v=2';
 
 const CATALOGO_POR_ASENTAMIENTO = { O6: 'granja', E5: 'granja' };
 const POR_DEFECTO = 'E5';   // el que se abre si la dirección no dice otro
@@ -36,7 +36,7 @@ let espacio = false;
 // Arranque
 // ---------------------------------------------------------------------------------------------------------------
 async function iniciar() {
-  const lista = await (await fetch('datos/asentamientos.json')).json();
+  const lista = await (await fetch('datos/asentamientos.json', { cache: 'no-cache' })).json();
   const params = new URLSearchParams(location.search);
   const preparados = lista.filter((a) => a.preparado);
   const pedido = params.get('a') || POR_DEFECTO;
@@ -49,7 +49,7 @@ async function iniciar() {
   sel.addEventListener('change', () => { location.search = '?a=' + sel.value; });
 
   terreno = await Terreno.cargar(`datos/${id}/`);
-  const catalogo = await (await fetch(`catalogos/${CATALOGO_POR_ASENTAMIENTO[id] || 'granja'}.json`)).json();
+  const catalogo = await (await fetch(`catalogos/${CATALOGO_POR_ASENTAMIENTO[id] || 'granja'}.json`, { cache: 'no-cache' })).json();
   plano = new Plano(terreno, catalogo);
   const recuperado = plano.recuperar();
   vista = new Vista($('#lienzo'), terreno, plano);

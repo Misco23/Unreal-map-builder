@@ -1,5 +1,5 @@
 // El plano de un asentamiento: lista de elementos, deshacer/rehacer, guardado automático y exportación.
-import { esquinas, r1, r2 } from './geometria.js';
+import { esquinas, r1, r2 } from './geometria.js?v=2';
 
 export const FORMATO = 'unreal-map-builder/plano';
 export const VERSION = 1;

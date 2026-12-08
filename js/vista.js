@@ -1,5 +1,5 @@
 // Dibujo del plano: fondo (mapa, relieve, curvas), elementos, selección y herramienta en curso.
-import { area, centro, longitud, rad, r1 } from './geometria.js';
+import { area, centro, longitud, rad, r1 } from './geometria.js?v=2';
 
 function aRgba(hex, a) {
   const n = parseInt(hex.slice(1), 16);
