@@ -44,6 +44,7 @@ Los controles están en el botón **?** del editor.
 | `datos/<ID>/` | Datos de cada asentamiento, sacados de HISTORIA: alturas (`alturas.bin`, decímetros en int16), mapa pintado, colores del terreno y bosque |
 | `catalogos/` | Qué se puede colocar en cada tipo de asentamiento, con medidas y (cuando lo haya) el modelo de Unreal |
 | `herramientas/preparar_asentamiento.py` | Prepara los datos de otro asentamiento desde HISTORIA |
+| `herramientas/ampliar_plano.py` | Amplía un pueblo sin cambiar su distribución (separa, agranda edificios y ensancha calles) y comprueba que nada choque |
 | `unreal/construir_plano.py` | Script del editor de Unreal que construye un plano |
 | `unreal/exportar_catalogo.py` | Script del editor de Unreal que lista los modelos de los packs con sus medidas |
 | `docs/FORMATO_PLANO.md` | Formato del plano y del catálogo |
